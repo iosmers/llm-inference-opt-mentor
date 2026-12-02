@@ -1,0 +1,28 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# GPU Profiler Artifacts & Heavy Traces (avoid committing large binary dumps)
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+*.qdstrm
+*.pt.trace.json
+*.perfetto-trace
+*.pb.gz
+profiles/
+traces/
+
+# Local logs & temp files
+*.log
+tmp/
